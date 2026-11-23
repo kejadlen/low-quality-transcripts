@@ -1,0 +1,1027 @@
+{
+ "model": "mlx-community/Qwen3-8B-4bit",
+ "prompt_version": 2,
+ "failed_chunks": [],
+ "mentions": [
+  {
+   "canonical": "Dave Arnold",
+   "type": "person",
+   "surface": "Dave Arnold",
+   "ts": "2:21"
+  },
+  {
+   "canonical": "Joe Hazen",
+   "type": "person",
+   "surface": "Joe Hazen",
+   "ts": "2:21"
+  },
+  {
+   "canonical": "Quinn",
+   "type": "person",
+   "surface": "Quinn",
+   "ts": "2:37"
+  },
+  {
+   "canonical": "Andrew Janjigi",
+   "type": "person",
+   "surface": "Andrew Janjigi",
+   "ts": "3:03"
+  },
+  {
+   "canonical": "Bread Utopia",
+   "type": "place",
+   "surface": "Bread Utopia",
+   "ts": "3:03"
+  },
+  {
+   "canonical": "Bread Utopia",
+   "type": "place",
+   "surface": "Bread Utopia",
+   "ts": "3:16"
+  },
+  {
+   "canonical": "Bread Utopia",
+   "type": "place",
+   "surface": "bread utopia",
+   "ts": "3:30"
+  },
+  {
+   "canonical": "Bread Utopia",
+   "type": "place",
+   "surface": "bread utopia",
+   "ts": "3:58"
+  },
+  {
+   "canonical": "Whole Foods Market",
+   "type": "place",
+   "surface": "Whole Foods Market",
+   "ts": "0:57"
+  },
+  {
+   "canonical": "Whole Foods Market",
+   "type": "place",
+   "surface": "Whole Foods Market",
+   "ts": "1:19"
+  },
+  {
+   "canonical": "Harlem Globe Charters",
+   "type": "place",
+   "surface": "Harlem Globe Charters",
+   "ts": "1:36"
+  },
+  {
+   "canonical": "Harlem Globe Charters",
+   "type": "place",
+   "surface": "Harlem Globe Charters",
+   "ts": "1:54"
+  },
+  {
+   "canonical": "Sprite",
+   "type": "ingredient",
+   "surface": "Sprite",
+   "ts": "1:54"
+  },
+  {
+   "canonical": "spence",
+   "type": "ingredient",
+   "surface": "spence",
+   "ts": "6:14"
+  },
+  {
+   "canonical": "spence",
+   "type": "ingredient",
+   "surface": "spence",
+   "ts": "6:20"
+  },
+  {
+   "canonical": "BNM",
+   "type": "place",
+   "surface": "BNM",
+   "ts": "7:15"
+  },
+  {
+   "canonical": "BNM",
+   "type": "place",
+   "surface": "BNM",
+   "ts": "7:22"
+  },
+  {
+   "canonical": "navy bean",
+   "type": "ingredient",
+   "surface": "navy bean",
+   "ts": "7:40"
+  },
+  {
+   "canonical": "confit",
+   "type": "technique",
+   "surface": "confi",
+   "ts": "5:26"
+  },
+  {
+   "canonical": "Modernist Bread",
+   "type": "place",
+   "surface": "Modernist Bread",
+   "ts": "6:37"
+  },
+  {
+   "canonical": "Kitchen Arts and Letters",
+   "type": "place",
+   "surface": "Kitchen Arts and Letters",
+   "ts": "7:48"
+  },
+  {
+   "canonical": "John Thornton",
+   "type": "person",
+   "surface": "John Thornton",
+   "ts": "8:46"
+  },
+  {
+   "canonical": "Toast",
+   "type": "technique",
+   "surface": "toast",
+   "ts": "8:46"
+  },
+  {
+   "canonical": "Moby Dick",
+   "type": "technique",
+   "surface": "Moby Dick",
+   "ts": "13:11"
+  },
+  {
+   "canonical": "Clam Chowder",
+   "type": "technique",
+   "surface": "clam chowder",
+   "ts": "13:34"
+  },
+  {
+   "canonical": "Clam Chowder",
+   "type": "technique",
+   "surface": "clam chowder",
+   "ts": "13:46"
+  },
+  {
+   "canonical": "Clam Chowder",
+   "type": "technique",
+   "surface": "clam chowder",
+   "ts": "14:18"
+  },
+  {
+   "canonical": "Clam Chowder",
+   "type": "technique",
+   "surface": "clam chowder",
+   "ts": "14:51"
+  },
+  {
+   "canonical": "Clam Chowder",
+   "type": "technique",
+   "surface": "clam chowder",
+   "ts": "16:02"
+  },
+  {
+   "canonical": "Clam Chowder",
+   "type": "technique",
+   "surface": "clam chowder",
+   "ts": "16:27"
+  },
+  {
+   "canonical": "New England Clam Chowder",
+   "type": "technique",
+   "surface": "New England clam chowder",
+   "ts": "16:27"
+  },
+  {
+   "canonical": "Hickory Smoke Powder",
+   "type": "ingredient",
+   "surface": "Hickory smoke powder",
+   "ts": "16:41"
+  },
+  {
+   "canonical": "Hickory Smoke Powder",
+   "type": "ingredient",
+   "surface": "hickory smoke powder",
+   "ts": "16:51"
+  },
+  {
+   "canonical": "Lobster Base",
+   "type": "ingredient",
+   "surface": "lobster base",
+   "ts": "13:46"
+  },
+  {
+   "canonical": "Clam Juice",
+   "type": "ingredient",
+   "surface": "clam juice",
+   "ts": "14:18"
+  },
+  {
+   "canonical": "Sherry",
+   "type": "ingredient",
+   "surface": "sherry",
+   "ts": "14:51"
+  },
+  {
+   "canonical": "Red Potatoes",
+   "type": "ingredient",
+   "surface": "red potatoes",
+   "ts": "17:25"
+  },
+  {
+   "canonical": "Red Potatoes",
+   "type": "ingredient",
+   "surface": "red potatoes",
+   "ts": "17:31"
+  },
+  {
+   "canonical": "Yukon Gold Potatoes",
+   "type": "ingredient",
+   "surface": "Yukons",
+   "ts": "17:41"
+  },
+  {
+   "canonical": "Potato Flakes",
+   "type": "ingredient",
+   "surface": "potato flakes",
+   "ts": "11:48"
+  },
+  {
+   "canonical": "Parker House Rolls",
+   "type": "technique",
+   "surface": "Parker House rolls",
+   "ts": "11:48"
+  },
+  {
+   "canonical": "John Thorne",
+   "type": "person",
+   "surface": "John Thorne",
+   "ts": "15:23"
+  },
+  {
+   "canonical": "Downey's Charter",
+   "type": "technique",
+   "surface": "Downey's Charter",
+   "ts": "15:23"
+  },
+  {
+   "canonical": "Tomato Paste",
+   "type": "ingredient",
+   "surface": "tomato paste",
+   "ts": "16:27"
+  },
+  {
+   "canonical": "Butter",
+   "type": "ingredient",
+   "surface": "butter",
+   "ts": "16:41"
+  },
+  {
+   "canonical": "Russet Potatoes",
+   "type": "ingredient",
+   "surface": "russets",
+   "ts": "17:41"
+  },
+  {
+   "canonical": "Yellow Potatoes",
+   "type": "ingredient",
+   "surface": "yellow",
+   "ts": "17:31"
+  },
+  {
+   "canonical": "Dave Arnold",
+   "type": "person",
+   "surface": "Dave",
+   "ts": "18:40"
+  },
+  {
+   "canonical": "Dave Arnold",
+   "type": "person",
+   "surface": "Dave",
+   "ts": "19:04"
+  },
+  {
+   "canonical": "KitchenAid",
+   "type": "equipment",
+   "surface": "kitchen aid",
+   "ts": "22:10"
+  },
+  {
+   "canonical": "KitchenAid",
+   "type": "equipment",
+   "surface": "KitchenAid",
+   "ts": "25:18"
+  },
+  {
+   "canonical": "KitchenAid",
+   "type": "equipment",
+   "surface": "kitchen aid",
+   "ts": "27:03"
+  },
+  {
+   "canonical": "spiral mixer",
+   "type": "equipment",
+   "surface": "spiral",
+   "ts": "23:12"
+  },
+  {
+   "canonical": "spiral mixer",
+   "type": "equipment",
+   "surface": "spiral",
+   "ts": "24:05"
+  },
+  {
+   "canonical": "spiral mixer",
+   "type": "equipment",
+   "surface": "spiral",
+   "ts": "24:33"
+  },
+  {
+   "canonical": "spiral mixer",
+   "type": "equipment",
+   "surface": "spiral",
+   "ts": "25:04"
+  },
+  {
+   "canonical": "spiral mixer",
+   "type": "equipment",
+   "surface": "spiral",
+   "ts": "25:32"
+  },
+  {
+   "canonical": "spiral mixer",
+   "type": "equipment",
+   "surface": "spiral",
+   "ts": "26:21"
+  },
+  {
+   "canonical": "vibratory sifter",
+   "type": "equipment",
+   "surface": "vibratory sifter",
+   "ts": "18:40"
+  },
+  {
+   "canonical": "vibratory sifter",
+   "type": "equipment",
+   "surface": "vibratory sifter",
+   "ts": "21:09"
+  },
+  {
+   "canonical": "Famag",
+   "type": "equipment",
+   "surface": "Famag",
+   "ts": "26:21"
+  },
+  {
+   "canonical": "Famag",
+   "type": "equipment",
+   "surface": "Famag",
+   "ts": "27:03"
+  },
+  {
+   "canonical": "mesh size",
+   "type": "technique",
+   "surface": "mesh size",
+   "ts": "19:44"
+  },
+  {
+   "canonical": "mesh size",
+   "type": "technique",
+   "surface": "mesh sizes",
+   "ts": "21:14"
+  },
+  {
+   "canonical": "extraction rate",
+   "type": "technique",
+   "surface": "extraction rate",
+   "ts": "19:28"
+  },
+  {
+   "canonical": "extraction rate",
+   "type": "technique",
+   "surface": "extraction rate",
+   "ts": "19:44"
+  },
+  {
+   "canonical": "sieve",
+   "type": "equipment",
+   "surface": "sieve",
+   "ts": "19:28"
+  },
+  {
+   "canonical": "sieve",
+   "type": "equipment",
+   "surface": "sieves",
+   "ts": "21:14"
+  },
+  {
+   "canonical": "masonite",
+   "type": "equipment",
+   "surface": "masonite",
+   "ts": "21:48"
+  },
+  {
+   "canonical": "silicone beads",
+   "type": "ingredient",
+   "surface": "silicone beads",
+   "ts": "18:40"
+  },
+  {
+   "canonical": "eBay",
+   "type": "place",
+   "surface": "eBay",
+   "ts": "21:09"
+  },
+  {
+   "canonical": "AliExpress",
+   "type": "place",
+   "surface": "AliExpress",
+   "ts": "27:03"
+  },
+  {
+   "canonical": "KitchenAid",
+   "type": "equipment",
+   "surface": "KitchenAid",
+   "ts": "28:10"
+  },
+  {
+   "canonical": "KitchenAid",
+   "type": "equipment",
+   "surface": "KitchenAid",
+   "ts": "28:22"
+  },
+  {
+   "canonical": "KitchenAid",
+   "type": "equipment",
+   "surface": "Kitchen aid",
+   "ts": "28:36"
+  },
+  {
+   "canonical": "KitchenAid",
+   "type": "equipment",
+   "surface": "kitchen aid",
+   "ts": "29:32"
+  },
+  {
+   "canonical": "KitchenAid",
+   "type": "equipment",
+   "surface": "kitchen aid",
+   "ts": "33:28"
+  },
+  {
+   "canonical": "Bosch",
+   "type": "equipment",
+   "surface": "Bosch",
+   "ts": "28:36"
+  },
+  {
+   "canonical": "Bosch",
+   "type": "equipment",
+   "surface": "Bosch",
+   "ts": "28:50"
+  },
+  {
+   "canonical": "Bosch",
+   "type": "equipment",
+   "surface": "Bosch",
+   "ts": "29:23"
+  },
+  {
+   "canonical": "Ancarcerum",
+   "type": "equipment",
+   "surface": "Ancarcerum",
+   "ts": "28:36"
+  },
+  {
+   "canonical": "Ancarcerum",
+   "type": "equipment",
+   "surface": "Ancarcerum",
+   "ts": "28:50"
+  },
+  {
+   "canonical": "Ancarcerum",
+   "type": "equipment",
+   "surface": "ancarcerum",
+   "ts": "29:51"
+  },
+  {
+   "canonical": "Spiral",
+   "type": "equipment",
+   "surface": "spiral",
+   "ts": "30:09"
+  },
+  {
+   "canonical": "Spiral",
+   "type": "equipment",
+   "surface": "spiral",
+   "ts": "30:29"
+  },
+  {
+   "canonical": "Spiral",
+   "type": "equipment",
+   "surface": "spiral",
+   "ts": "33:28"
+  },
+  {
+   "canonical": "Spiral",
+   "type": "equipment",
+   "surface": "spiral",
+   "ts": "33:51"
+  },
+  {
+   "canonical": "Spiral",
+   "type": "equipment",
+   "surface": "spiral",
+   "ts": "34:29"
+  },
+  {
+   "canonical": "Brioche",
+   "type": "ingredient",
+   "surface": "brioche",
+   "ts": "29:32"
+  },
+  {
+   "canonical": "Brioche",
+   "type": "ingredient",
+   "surface": "brioche",
+   "ts": "30:29"
+  },
+  {
+   "canonical": "Brioche",
+   "type": "ingredient",
+   "surface": "brioche",
+   "ts": "31:26"
+  },
+  {
+   "canonical": "Butter",
+   "type": "ingredient",
+   "surface": "butter",
+   "ts": "29:32"
+  },
+  {
+   "canonical": "Butter",
+   "type": "ingredient",
+   "surface": "butter",
+   "ts": "29:51"
+  },
+  {
+   "canonical": "Butter",
+   "type": "ingredient",
+   "surface": "butter",
+   "ts": "30:29"
+  },
+  {
+   "canonical": "Butter",
+   "type": "ingredient",
+   "surface": "butter",
+   "ts": "30:57"
+  },
+  {
+   "canonical": "Butter",
+   "type": "ingredient",
+   "surface": "butter",
+   "ts": "32:13"
+  },
+  {
+   "canonical": "Tangjong",
+   "type": "ingredient",
+   "surface": "Tangjong",
+   "ts": "30:57"
+  },
+  {
+   "canonical": "Sourdough",
+   "type": "ingredient",
+   "surface": "sourdough",
+   "ts": "33:04"
+  },
+  {
+   "canonical": "Sweetbreads",
+   "type": "ingredient",
+   "surface": "sweetbreads",
+   "ts": "33:04"
+  },
+  {
+   "canonical": "Kitchen Arts and Letters",
+   "type": "place",
+   "surface": "Kitchen Arts and Letters",
+   "ts": "33:04"
+  },
+  {
+   "canonical": "Rasa",
+   "type": "place",
+   "surface": "Rasa",
+   "ts": "34:55"
+  },
+  {
+   "canonical": "Leppard",
+   "type": "person",
+   "surface": "Leppard",
+   "ts": "34:55"
+  },
+  {
+   "canonical": "Dan Leppard",
+   "type": "person",
+   "surface": "Dan Leppard",
+   "ts": "34:55"
+  },
+  {
+   "canonical": "Dave Arnold",
+   "type": "person",
+   "surface": "Dave",
+   "ts": "44:46"
+  },
+  {
+   "canonical": "WireMonkey",
+   "type": "person",
+   "surface": "WireMonkey",
+   "ts": "42:50"
+  },
+  {
+   "canonical": "WireMonkey",
+   "type": "person",
+   "surface": "WireMonkey",
+   "ts": "43:01"
+  },
+  {
+   "canonical": "Quinn",
+   "type": "person",
+   "surface": "Quinn",
+   "ts": "44:27"
+  },
+  {
+   "canonical": "Matt from Mystic Axe",
+   "type": "person",
+   "surface": "Matt",
+   "ts": "44:27"
+  },
+  {
+   "canonical": "French Culinary Institute",
+   "type": "place",
+   "surface": "FCI",
+   "ts": "43:59"
+  },
+  {
+   "canonical": "sourdough",
+   "type": "ingredient",
+   "surface": "sourdough",
+   "ts": "45:11"
+  },
+  {
+   "canonical": "commercial yeast",
+   "type": "ingredient",
+   "surface": "commercial yeast",
+   "ts": "44:27"
+  },
+  {
+   "canonical": "baker's yeast",
+   "type": "ingredient",
+   "surface": "baker's yeast",
+   "ts": "45:11"
+  },
+  {
+   "canonical": "starter",
+   "type": "ingredient",
+   "surface": "starter",
+   "ts": "40:29"
+  },
+  {
+   "canonical": "starter",
+   "type": "ingredient",
+   "surface": "starter",
+   "ts": "45:11"
+  },
+  {
+   "canonical": "starter",
+   "type": "ingredient",
+   "surface": "starter",
+   "ts": "46:07"
+  },
+  {
+   "canonical": "bulk fermentation",
+   "type": "technique",
+   "surface": "bulk fermentation",
+   "ts": "39:33"
+  },
+  {
+   "canonical": "final proof",
+   "type": "technique",
+   "surface": "final proof",
+   "ts": "39:33"
+  },
+  {
+   "canonical": "final proof",
+   "type": "technique",
+   "surface": "final proof",
+   "ts": "40:29"
+  },
+  {
+   "canonical": "fermentation",
+   "type": "technique",
+   "surface": "fermentation",
+   "ts": "39:33"
+  },
+  {
+   "canonical": "fermentation",
+   "type": "technique",
+   "surface": "fermentation",
+   "ts": "40:29"
+  },
+  {
+   "canonical": "retardation",
+   "type": "technique",
+   "surface": "retardation",
+   "ts": "40:29"
+  },
+  {
+   "canonical": "shoe dough",
+   "type": "ingredient",
+   "surface": "shoe dough",
+   "ts": "43:01"
+  },
+  {
+   "canonical": "gougers",
+   "type": "ingredient",
+   "surface": "gougers",
+   "ts": "43:01"
+  },
+  {
+   "canonical": "gougers",
+   "type": "ingredient",
+   "surface": "gougers",
+   "ts": "43:59"
+  },
+  {
+   "canonical": "eclairs",
+   "type": "ingredient",
+   "surface": "eclairs",
+   "ts": "43:01"
+  },
+  {
+   "canonical": "Parisian yucky",
+   "type": "ingredient",
+   "surface": "Parisian yucky",
+   "ts": "43:01"
+  },
+  {
+   "canonical": "stock pot",
+   "type": "equipment",
+   "surface": "stock pot",
+   "ts": "43:59"
+  },
+  {
+   "canonical": "Borden Taylor bread shell floors",
+   "type": "equipment",
+   "surface": "Borden Taylor bread shell floors",
+   "ts": "50:07"
+  },
+  {
+   "canonical": "Dutch oven",
+   "type": "equipment",
+   "surface": "Dutch oven",
+   "ts": "50:07"
+  },
+  {
+   "canonical": "Dutch oven",
+   "type": "equipment",
+   "surface": "Dutch oven",
+   "ts": "53:14"
+  },
+  {
+   "canonical": "hotel pan",
+   "type": "equipment",
+   "surface": "hotel pan",
+   "ts": "50:07"
+  },
+  {
+   "canonical": "hotel pan",
+   "type": "equipment",
+   "surface": "hotel pan",
+   "ts": "51:12"
+  },
+  {
+   "canonical": "hotel pan",
+   "type": "equipment",
+   "surface": "hotel pan",
+   "ts": "52:41"
+  },
+  {
+   "canonical": "pressure cooker",
+   "type": "equipment",
+   "surface": "pressure cooker",
+   "ts": "53:35"
+  },
+  {
+   "canonical": "pressure cooker",
+   "type": "equipment",
+   "surface": "pressure cooker",
+   "ts": "53:57"
+  },
+  {
+   "canonical": "steam injection",
+   "type": "technique",
+   "surface": "steam injection",
+   "ts": "53:35"
+  },
+  {
+   "canonical": "sourdough starter",
+   "type": "ingredient",
+   "surface": "sourdough starter",
+   "ts": "49:14"
+  },
+  {
+   "canonical": "fermentation",
+   "type": "technique",
+   "surface": "fermentation",
+   "ts": "55:19"
+  },
+  {
+   "canonical": "hydration",
+   "type": "technique",
+   "surface": "hydration",
+   "ts": "57:05"
+  },
+  {
+   "canonical": "hydrocolloids",
+   "type": "ingredient",
+   "surface": "hydrocolloids",
+   "ts": "56:23"
+  },
+  {
+   "canonical": "Rich",
+   "type": "person",
+   "surface": "Rich",
+   "ts": "1:00:44"
+  },
+  {
+   "canonical": "Koji",
+   "type": "person",
+   "surface": "Koji",
+   "ts": "1:00:44"
+  },
+  {
+   "canonical": "Alchemy",
+   "type": "place",
+   "surface": "Alchemy",
+   "ts": "1:00:44"
+  },
+  {
+   "canonical": "Parker House Rolls",
+   "type": "place",
+   "surface": "Parker House rolls",
+   "ts": "1:01:12"
+  },
+  {
+   "canonical": "Kitchen Arts and Letters",
+   "type": "place",
+   "surface": "Kitchen Arts and Letters",
+   "ts": "1:03:31"
+  },
+  {
+   "canonical": "Mock Mill",
+   "type": "equipment",
+   "surface": "mock mill",
+   "ts": "58:06"
+  },
+  {
+   "canonical": "Mock Mill",
+   "type": "equipment",
+   "surface": "mock mill",
+   "ts": "58:36"
+  },
+  {
+   "canonical": "Mock Mill",
+   "type": "equipment",
+   "surface": "mock mill",
+   "ts": "59:22"
+  },
+  {
+   "canonical": "Kitchen Aid Mill",
+   "type": "equipment",
+   "surface": "kitchen aid mill",
+   "ts": "58:06"
+  },
+  {
+   "canonical": "Kitchen Aid Mill",
+   "type": "equipment",
+   "surface": "Kitchen aid",
+   "ts": "58:53"
+  },
+  {
+   "canonical": "Kitchen Aid Mill",
+   "type": "equipment",
+   "surface": "kitchen aid mill",
+   "ts": "59:22"
+  },
+  {
+   "canonical": "Como Mio",
+   "type": "equipment",
+   "surface": "Como Mio",
+   "ts": "58:53"
+  },
+  {
+   "canonical": "Mormon Mill",
+   "type": "equipment",
+   "surface": "Mormon mill",
+   "ts": "58:53"
+  },
+  {
+   "canonical": "Neutra Mill",
+   "type": "equipment",
+   "surface": "neutra mill",
+   "ts": "58:53"
+  },
+  {
+   "canonical": "Red Cell",
+   "type": "equipment",
+   "surface": "red cell",
+   "ts": "58:53"
+  },
+  {
+   "canonical": "Burlap",
+   "type": "ingredient",
+   "surface": "burlaps",
+   "ts": "1:02:13"
+  },
+  {
+   "canonical": "Couche Material",
+   "type": "ingredient",
+   "surface": "couche material",
+   "ts": "1:02:47"
+  },
+  {
+   "canonical": "Glutinous Rice Flour",
+   "type": "ingredient",
+   "surface": "glutinous rice flour",
+   "ts": "1:01:21"
+  },
+  {
+   "canonical": "Bon Me",
+   "type": "ingredient",
+   "surface": "bon me",
+   "ts": "1:01:36"
+  },
+  {
+   "canonical": "Bon Me",
+   "type": "ingredient",
+   "surface": "bon me",
+   "ts": "1:01:53"
+  },
+  {
+   "canonical": "Baguette",
+   "type": "ingredient",
+   "surface": "baguette",
+   "ts": "1:01:36"
+  },
+  {
+   "canonical": "Baguette",
+   "type": "ingredient",
+   "surface": "baguette",
+   "ts": "1:01:53"
+  },
+  {
+   "canonical": "Amino Sauce",
+   "type": "ingredient",
+   "surface": "Amino sauce",
+   "ts": "1:00:38"
+  },
+  {
+   "canonical": "Sourdough Discard",
+   "type": "ingredient",
+   "surface": "sourdough discard",
+   "ts": "1:00:56"
+  },
+  {
+   "canonical": "Armenian Recipes",
+   "type": "ingredient",
+   "surface": "Armenian recipes",
+   "ts": "1:02:59"
+  },
+  {
+   "canonical": "Armenian Cuisine",
+   "type": "place",
+   "surface": "Armenian",
+   "ts": "1:02:59"
+  },
+  {
+   "canonical": "Armenian Cuisine",
+   "type": "place",
+   "surface": "Armenian",
+   "ts": "1:03:26"
+  },
+  {
+   "canonical": "Harlem Globe Charters",
+   "type": "place",
+   "surface": "Harlem Globe Charters",
+   "ts": "1:04:09"
+  },
+  {
+   "canonical": "Harlem Globe Charters",
+   "type": "place",
+   "surface": "Harlem Globe Charters",
+   "ts": "1:04:31"
+  },
+  {
+   "canonical": "Sprite",
+   "type": "ingredient",
+   "surface": "Sprite",
+   "ts": "1:04:09"
+  }
+ ]
+}
