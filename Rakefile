@@ -216,9 +216,10 @@ task :test do
   ruby "-Ilib", "-e", "Dir['test/**/*_test.rb'].each { require File.expand_path(it) }"
 end
 
-desc "Download, transcribe, and render all episodes"
+desc "Download, transcribe, render, and extract entities from all episodes"
 task :sync do
   EPISODE_TASKS.each { |et| Rake::Task[et.text_path].invoke }
+  Rake::Task["entities:next"].invoke
 end
 
 desc "List all episodes from the feed"

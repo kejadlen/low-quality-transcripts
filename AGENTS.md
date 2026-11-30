@@ -36,9 +36,10 @@ file is only rebuilt when it's missing, so an empty `cache/` never
 triggers downloads; `rake retranscribe[N]` deletes it to force one. The
 static site is generated from the text files and is not committed.
 
-Entity extraction is a separate stage: `bin/extract-entities` runs a
-local MLX LLM (Qwen3-8B, about two minutes per episode) over the text
-and writes `entities/<transcriber>/<slug>.json`. Those are committed,
+Entity extraction is a separate stage that `rake sync` runs after
+rendering: `bin/extract-entities` runs a local MLX LLM (Qwen3-8B,
+about two minutes per episode) over the text and writes
+`entities/<transcriber>/<slug>.json`. Those are committed,
 since CI can't rerun them. `lib/graph.rb` merges them at build time
 using `entities/aliases.yml`, keeping entities seen in two or more
 episodes, and the site renders a page per entity under `entities/`.
@@ -83,7 +84,7 @@ model paths. Others use no constructor arguments.
 
 | Task | Description |
 |------|-------------|
-| `rake sync` | Download, transcribe, and render all episodes |
+| `rake sync` | Download, transcribe, render, and extract entities from all episodes |
 | `rake episodes` | List episodes with transcription status |
 | `rake transcribe[N]` | Transcribe a single episode by number |
 | `rake retranscribe[N]` | Re-transcribe from scratch |
